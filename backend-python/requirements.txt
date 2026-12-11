@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+prophet
+pandas
+numpy
+supabase
+python-dotenv
+reportlab
+openpyxl
+pydantic
+python-multipart
+pyjwt

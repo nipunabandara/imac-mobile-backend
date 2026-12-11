@@ -1,0 +1,19 @@
+{
+  "statusCode": 200,
+  "headers": {
+    "x-powered-by": "Express",
+    "access-control-allow-origin": "*",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "115",
+    "etag": "W/\"73-gQWj/pvpxPx+O8FfFPUmLX3whZU\"",
+    "date": "Mon, 31 Aug 2026 15:05:30 GMT",
+    "connection": "keep-alive",
+    "keep-alive": "timeout=5"
+  },
+  "body": {
+    "message": "✅ Supabase connected successfully!",
+    "connection": "Active",
+    "ready": "Ready for queries",
+    "sampleRows": 1
+  }
+}
